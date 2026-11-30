@@ -1,3 +1,3 @@
-import baseRepository from "./base.repository.js";
+// import baseRepository from "./base.repository.js";
 
-export  class roomCategoryRepo extends baseRepository <
+// export  class roomCategoryRepo extends baseRepository <
