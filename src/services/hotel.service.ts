@@ -1,5 +1,5 @@
 import { hotelUserDTO, updateHotelUserDTO } from "../dto/hotel.dto.js";
-import { createHotel, getAllHotels, getHotelById, softDeleteHotel, updateHotel } from "../repository/hotel.repository.js";
+import { createHotel, getAllHotels, getHotelById, softDeleteHotel, updateHotel } from "../repositories/hotel.repository.js";
 
 export async function createHotelService(hotelData: hotelUserDTO) {
     const hotel = await createHotel(hotelData);
