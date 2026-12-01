@@ -9,7 +9,7 @@ import {
 import sequelize from './sequelize.js';
 import {Hotel} from './hotel.js';
 
-enum RoomType {
+export enum RoomType {
   SINGLE = 'SINGLE',
   DOUBLE = 'DOUBLE',
   FAMILY = 'FAMILY',
